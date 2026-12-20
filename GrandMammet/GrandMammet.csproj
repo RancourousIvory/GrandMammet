@@ -1,0 +1,13 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Description>Every Grand Company achievement as an ordered plan, and when to switch company.</Description>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Leve Mammet's own leve table and "can take" rule, from its repository (git submodule). -->
+    <Compile Include="..\external\LeveMammet\LeveMammet\LeveData.cs" Link="Leves\LeveData.cs" />
+    <Compile Include="..\external\LeveMammet\LeveMammet\Phases.cs" Link="Leves\Phases.cs" />
+    <EmbeddedResource Include="..\external\LeveMammet\LeveMammet\givers.json" LogicalName="LeveMammet.givers.json" />
+  </ItemGroup>
+</Project>

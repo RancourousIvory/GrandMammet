@@ -1,0 +1,3 @@
+[submodule "external/LeveMammet"]
+	path = external/LeveMammet
+	url = https://github.com/RancourousIvory/LeveMammet.git

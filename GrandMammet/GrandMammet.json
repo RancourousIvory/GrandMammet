@@ -1,0 +1,9 @@
+{
+  "Author": "RancourousIvory",
+  "Name": "Grand Mammet",
+  "Punchline": "Every Grand Company achievement as a plan, and when to switch company.",
+  "Description": "Tracks all 72 Grand Company achievements for the Maelstrom, the Twin Adder and the Immortal Flames, and turns what's left into an ordered list of steps with time estimates: rank-ups, supply and provisioning missions, company leves, hunting logs, squadron missions and seal purchases.\n\nPlays every order of the three companies day by day and tells you when to switch, with what you keep, what's locked and what it costs.\n\nAsks the server for your achievement counts only when you press Refresh counts (or turn on automatic refresh), the same request the game's Achievements window makes.\n\nEnglish game clients only for now.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/RancourousIvory/GrandMammet",
+  "Tags": ["grand company", "achievement", "maelstrom", "twin adder", "immortal flames", "supply", "provisioning", "squadron", "hunting log", "leve"]
+}
